@@ -47,3 +47,6 @@ docker run --name vhrservertest -p 8081:8081 --network vhr-app --network-alias v
 cd vuehr
 docker build -f .\Dockerfile -t vuehr:1.0 .
 ```
+## 本地启动
+
+访问 http://localhost:8080/index.html
