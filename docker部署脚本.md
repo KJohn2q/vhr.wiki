@@ -46,6 +46,7 @@ docker run --name vhrservertest -p 8081:8081 --network vhr-app --network-alias v
 ```
 cd vuehr
 docker build -f .\Dockerfile -t vuehr:1.0 .
+docker run -it --name vuehr-app -p 8080:80 --network vhr-app -e mailserverhost=mailservertest -e vhrserverhost=vhrservertest vuehr:1.0
 ```
 ## 本地启动
 
